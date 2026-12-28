@@ -1,0 +1,2 @@
+# CSS
+`styles.css` controla colores, tipografía, composición, tarjetas, responsive y animaciones. Los colores principales se declaran al inicio en `:root`. Las fotografías de portada y portafolio se referencian en las reglas `.hero-image`, `.project-clinic`, `.project-hotel` y `.project-studio`.

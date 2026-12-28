@@ -1,0 +1,2 @@
+# Imágenes locales
+Carpeta reservada para fotografías, logos y recursos propios. El diseño inicial carga imágenes desde Unsplash CDN. Para hacer el sitio menos dependiente de internet, descarga aquí imágenes con licencia que permita su uso y cambia las URLs correspondientes en `assets/css/styles.css`.

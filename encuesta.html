@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b55">
+  <meta name="description" content="Cuéntanos sobre tu negocio y recibe una propuesta para tu página web profesional con Páginas México.">
+  <title>Brief de proyecto web | Páginas México</title>
+  <style>
+    :root{--navy:#102b55;--blue:#2474d2;--sky:#eaf3ff;--ink:#182438;--muted:#65748a;--line:#dce5f0;--white:#fff}
+    *{box-sizing:border-box} body{margin:0;background:#f4f7fb;color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.5}
+    .top{background:linear-gradient(120deg,#0c2144,#174c86);color:#fff;padding:34px 20px 70px}
+    .wrap{width:min(900px,calc(100% - 32px));margin:auto}.brand{font-size:13px;letter-spacing:2px;font-weight:800;text-transform:uppercase;color:#cfe3ff}
+    h1{font-size:clamp(28px,5vw,43px);line-height:1.1;margin:15px 0 12px}.top p{max-width:650px;color:#e1edff;margin:0;font-size:16px}
+    main{margin:-38px auto 50px;position:relative}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,38px);box-shadow:0 18px 55px #17345b12}
+    .intro{display:flex;justify-content:space-between;gap:15px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:25px}
+    .intro strong{color:var(--navy);font-size:18px}.tag{font-size:12px;color:#1e5da6;background:var(--sky);padding:7px 11px;border-radius:30px;white-space:nowrap}
+    fieldset{border:0;padding:0;margin:0 0 28px}legend{font-size:19px;font-weight:800;color:var(--navy);margin-bottom:15px}
+    .hint{font-size:13px;color:var(--muted);margin:-9px 0 16px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+    .field{display:flex;flex-direction:column;gap:6px}.full{grid-column:1/-1}
+    label,.label{font-size:13px;font-weight:700;color:#34445b}
+    input,select,textarea{width:100%;border:1px solid #cbd7e5;border-radius:10px;padding:12px 13px;background:#fff;color:var(--ink);font:inherit;font-size:14px;outline:none}
+    input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #2474d21a}
+    textarea{min-height:94px;resize:vertical}
+    .checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .check{display:flex;align-items:flex-start;gap:9px;padding:11px;border:1px solid var(--line);border-radius:10px;font-size:13px;font-weight:500}
+    .check input{width:16px;height:16px;margin:2px 0 0;accent-color:var(--blue);flex:0 0 auto}
+    .actions{border-top:1px solid var(--line);padding-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+    button{border:0;border-radius:11px;background:#16834a;color:#fff;padding:14px 20px;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 8px 20px #16834a25}
+    button:hover{background:#116b3c}button:focus-visible{outline:3px solid #80b5f4;outline-offset:3px}
+    .small{font-size:12px;color:var(--muted);max-width:430px}.required{color:#c0392b}
+    footer{text-align:center;color:#8290a3;font-size:12px;padding:0 15px 30px}
+    @media(max-width:620px){.grid,.checks{grid-template-columns:1fr}.intro{align-items:flex-start;flex-direction:column}.top{padding-bottom:62px}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="brand">PÁGINAS MÉXICO · PROYECTOS DIGITALES</div>
+      <h1>Hagamos que tu negocio<br>tenga presencia profesional.</h1>
+      <p>Primero diseñamos tu página web y, cuando estés satisfecho con el resultado, realizas el pago. Responde este breve cuestionario. Con tus respuestas podremos entender tu negocio, tus objetivos y el tipo de página web que necesitas.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form class="panel" id="briefForm">
+      <div class="intro">
+        <strong>Cuestionario de proyecto web</strong>
+        <span class="tag">Aproximadamente 5 minutos</span>
+      </div>
+
+      <fieldset>
+        <legend>01 · Datos de contacto</legend>
+        <p class="hint">¿Quién eres y cómo podemos comunicarnos contigo?</p>
+        <div class="grid">
+          <div class="field"><label for="nombre">Nombre completo <span class="required">*</span></label><input id="nombre" name="Nombre" required placeholder="Tu nombre"></div>
+          <div class="field"><label for="negocio">Nombre del negocio o marca <span class="required">*</span></label><input id="negocio" name="Negocio" required placeholder="Nombre comercial"></div>
+          <div class="field"><label for="whatsapp">Tu WhatsApp <span class="required">*</span></label><input id="whatsapp" name="WhatsApp del cliente" type="tel" required placeholder="10 dígitos o código de país"></div>
+          <div class="field"><label for="correo">Correo electrónico</label><input id="correo" name="Correo" type="email" placeholder="tunombre@correo.com"></div>
+          <div class="field full"><label for="ubicacion">Ciudad y estado</label><input id="ubicacion" name="Ubicación" placeholder="Ej. Puebla, Puebla"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>02 · Conoce tu negocio</legend>
+        <div class="grid">
+          <div class="field"><label for="giro">¿A qué se dedica tu negocio? <span class="required">*</span></label><input id="giro" name="Giro del negocio" required placeholder="Ej. Consultorio dental, restaurante..."></div>
+          <div class="field"><label for="tiempo">¿Cuántos años lleva tu negocio ofreciendo sus servicios?</label><select id="tiempo" name="Antigüedad"><option value="">Selecciona una opción</option><option>Estoy por iniciar</option><option>Menos de un año</option><option>De 1 a 3 años</option><option>De 3 a 5 años</option><option>Más de 5 años</option></select></div>
+          <div class="field full"><label for="descripcion">Describe brevemente tus productos o servicios</label><textarea id="descripcion" name="Descripción del negocio" placeholder="¿Qué vendes o qué servicio ofreces? ¿Qué te hace diferente?"></textarea></div>
+          <div class="field full"><label for="redes">¿Tienes redes sociales o una página actual? Comparte los enlaces</label><textarea id="redes" name="Redes y página actual" placeholder="Facebook, Instagram, TikTok, sitio web..."></textarea></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>03 · Objetivo de tu página web</legend>
+        <p class="hint">Selecciona lo que esperas conseguir (puedes elegir varias opciones).</p>
+        <div class="checks">
+          <label class="check"><input type="checkbox" name="Objetivos" value="Conseguir más clientes">Conseguir más clientes</label>
+          <label class="check"><input type="checkbox" name="Objetivos" value="Mostrar productos o servicios">Mostrar mis productos o servicios</label>
+          <label class="check"><input type="checkbox" name="Objetivos" value="Recibir solicitudes y cotizaciones">Recibir solicitudes y cotizaciones</label>
+          <label class="check"><input type="checkbox" name="Objetivos" value="Vender por internet">Vender por internet</label>
+          <label class="check"><input type="checkbox" name="Objetivos" value="Agendar citas o reservaciones">Agendar citas o reservaciones</label>
+          <label class="check"><input type="checkbox" name="Objetivos" value="Dar confianza y presencia profesional">Dar confianza y presencia profesional</label>
+          <label class="check"><input type="checkbox" name="Objetivos" value="Recibir mensajes por WhatsApp">Recibir mensajes por WhatsApp</label>
+          <label class="check"><input type="checkbox" name="Objetivos" value="Otro objetivo">Otro objetivo</label>
+        </div>
+        <div class="field" style="margin-top:14px"><label for="clienteIdeal">¿Quiénes son tus clientes ideales?</label><textarea id="clienteIdeal" name="Clientes ideales" placeholder="Ej. Familias de la zona, empresas, jóvenes, pacientes..."></textarea></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>04 · ¿Qué debería incluir?</legend>
+        <p class="hint">Marca las secciones o funciones que te interesan.</p>
+        <div class="checks">
+          <label class="check"><input type="checkbox" name="Secciones" value="Inicio / presentación">Inicio / presentación</label>
+          <label class="check"><input type="checkbox" name="Secciones" value="Quiénes somos">Quiénes somos</label>
+          <label class="check"><input type="checkbox" name="Secciones" value="Productos o servicios">Productos o servicios</label>
+          <label class="check"><input type="checkbox" name="Secciones" value="Galería de fotos">Galería de fotos</label>
+          <label class="check"><input type="checkbox" name="Secciones" value="Testimonios">Testimonios</label>
+          <label class="check"><input type="checkbox" name="Secciones" value="Preguntas frecuentes">Preguntas frecuentes</label>
+          <label class="check"><input type="checkbox" name="Secciones" value="Contacto y mapa">Contacto y mapa</label>
+          <label class="check"><input type="checkbox" name="Secciones" value="Catálogo de productos">Catálogo de productos</label>
+          <label class="check"><input type="checkbox" name="Secciones" value="Tienda y pagos en línea">Tienda y pagos en línea</label>
+          <label class="check"><input type="checkbox" name="Secciones" value="Reservas o citas">Reservas o citas</label>
+          <label class="check"><input type="checkbox" name="Secciones" value="Formulario de contacto">Formulario de contacto</label>
+          <label class="check"><input type="checkbox" name="Secciones" value="Chat o asistente">Chat o asistente</label>
+        </div>
+        <div class="grid" style="margin-top:15px">
+          <div class="field"><label for="idioma">¿En qué idioma?</label><select id="idioma" name="Idioma"><option>Español</option><option>Español e inglés</option><option>Otro / por definir</option></select></div>
+          <div class="field"><label for="contenido">¿Tienes fotos, logotipo y textos?</label><select id="contenido" name="Material disponible"><option value="">Selecciona</option><option>Sí, tengo todo</option><option>Tengo algunas cosas</option><option>No, necesito apoyo para crearlos</option></select></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>05 · Diseño e imagen</legend>
+        <div class="grid">
+          <div class="field"><label for="estilo">¿Qué estilo te gustaría?</label><select id="estilo" name="Estilo visual"><option value="">Selecciona una opción</option><option>Elegante y minimalista</option><option>Corporativo y serio</option><option>Moderno y tecnológico</option><option>Creativo y colorido</option><option>Natural y cercano</option><option>No estoy seguro, acepto una propuesta</option></select></div>
+          <div class="field"><label for="colores">¿Qué colores prefieres?</label><input id="colores" name="Colores" placeholder="Ej. Azul marino, blanco y dorado"></div>
+          <div class="field full"><label for="referencias">¿Hay alguna página web cuyo diseño te guste? Pega el enlace</label><input id="referencias" name="Páginas de referencia" type="url" placeholder="https://..."></div>
+          <div class="field full"><label for="detalles">¿Qué te gustaría que sintiera una persona al entrar a tu página?</label><textarea id="detalles" name="Sensación y detalles de diseño" placeholder="Ej. Confianza, exclusividad, tranquilidad, innovación..."></textarea></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>06 · Dominio, tiempos e inversión</legend>
+        <div class="grid">
+          <div class="field"><label for="dominio">¿Ya tienes un dominio?</label><select id="dominio" name="Dominio"><option value="">Selecciona</option><option>Sí, ya tengo uno</option><option>No, necesito comprarlo</option><option>No sé qué es un dominio</option></select></div>
+          <div class="field"><label for="fecha">¿Cuándo te gustaría tenerla lista?</label><select id="fecha" name="Fecha deseada"><option value="">Selecciona</option><option>Lo antes posible</option><option>En 1 a 2 semanas</option><option>En 1 mes</option><option>Estoy explorando opciones</option></select></div>
+          <div class="field"><label for="inversion">¿Qué inversión tienes contemplada?</label><select id="inversion" name="Presupuesto estimado"><option value="">Prefiero conversarlo</option><option>Menos de $3,000 MXN</option><option>$3,000 a $5,000 MXN</option><option>$5,000 a $8,000 MXN</option><option>$8,000 a $15,000 MXN</option><option>Más de $15,000 MXN</option></select></div>
+          <div class="field"><label for="mantenimiento">¿Te interesa soporte y mantenimiento?</label><select id="mantenimiento" name="Soporte y mantenimiento"><option value="">Selecciona</option><option>Sí, quiero acompañamiento</option><option>Solo necesito el desarrollo</option><option>Quiero conocer las opciones</option></select></div>
+          <div class="field full"><label for="extra">¿Hay algo más que debamos saber?</label><textarea id="extra" name="Comentarios adicionales" placeholder="Cuéntanos cualquier idea, necesidad o detalle importante."></textarea></div>
+        </div>
+      </fieldset>
+
+      <div class="actions">
+        <button type="submit">Enviar respuestas por WhatsApp ↗</button>
+        <span class="small">Al enviar, se abrirá WhatsApp con tus respuestas listas para compartir. Solo tendrás que pulsar “Enviar” dentro de WhatsApp.</span>
+      </div>
+    </form>
+  </main>
+  <footer>© Páginas México · Tu negocio merece una presencia digital profesional.</footer>
+
+  <script>
+    // IMPORTANTE: reemplaza este número por tu WhatsApp, con código de país y sin +, espacios ni guiones.
+    // Ejemplo de México: 5212221234567
+    const WHATSAPP_DESTINO = "2211119625";
+
+    document.getElementById("briefForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      if (!this.reportValidity()) return;
+
+      const datos = new FormData(this);
+      const secciones = [
+        "📋 *NUEVA SOLICITUD DE PÁGINA WEB — PÁGINAS MÉXICO*",
+        "--------------------------------"
+      ];
+
+      const grupos = {};
+      for (const [clave, valor] of datos.entries()) {
+        if (!grupos[clave]) grupos[clave] = [];
+        grupos[clave].push(valor);
+      }
+
+      for (const [clave, valores] of Object.entries(grupos)) {
+        secciones.push("*" + clave + ":* " + valores.join(", "));
+      }
+
+      secciones.push("--------------------------------");
+      secciones.push("Enviado desde el cuestionario web de Páginas México.");
+      const mensaje = secciones.join("\n");
+
+      if (WHATSAPP_DESTINO.includes("X")) {
+        alert("Falta configurar tu número de WhatsApp en el código. Busca WHATSAPP_DESTINO y reemplaza el número de ejemplo.");
+        return;
+      }
+
+      const url = "https://wa.me/" + WHATSAPP_DESTINO + "?text=" + encodeURIComponent(mensaje);
+      window.open(url, "_blank", "noopener,noreferrer");
+    });
+  </script>
+</body>
+</html>
